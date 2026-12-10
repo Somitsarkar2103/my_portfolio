@@ -33,6 +33,10 @@ Every push to the connected branch can trigger a new deployment.
 - The GitHub repository section reads public repositories from the GitHub public API.
 - The Campus Intelligence dashboard preview is illustrative sample data; use the live demo link to access the deployed application.
 
+## Live Portfolio
+
+**Visit the deployed portfolio:** https://myportfoliowebsite-dun.vercel.app/
+
 ## Links
 
 - GitHub: https://github.com/Somitsarkar2103
